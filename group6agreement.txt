@@ -1,0 +1,5 @@
+- Everyone contributes equally, doesn't matter if it's a "bad idea"
+- Working on code separately is ok, just as long as everyone is communicating and makes sure no one falls behind
+- GenAI can be used as a last resort, but try to rely on other group members
+- If we DO need to use GenAI, then we report that it's been used and we aren't copy-pasting the whole question into it
+- If there is a disagreement, then try testing each idea and see which one works better
